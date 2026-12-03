@@ -37,7 +37,7 @@ export const rotateCornersAndCountSquares = (
   let count = !isOutsideGrid(grid, square) && isForest(grid, square) ? 1 : 0;
   const { edgeLength, topLeft } = square;
 
-  if (edgeLength === 1) {
+  if (edgeLength === 1 || topLeft.x === 0) {
     return count;
   }
 
@@ -52,6 +52,10 @@ export const rotateCornersAndCountSquares = (
       bottomRight: { x: topLeft.x + dx - dy, y: topLeft.y + dx + dy },
       bottomLeft: { x: topLeft.x - dy, y: topLeft.y + dx },
     };
+
+    if (rotatedSquare.bottomLeft.x < 0) {
+      return count;
+    }
 
     if (!isOutsideGrid(grid, rotatedSquare) && isForest(grid, rotatedSquare)) {
       count++;
