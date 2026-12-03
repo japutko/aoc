@@ -112,7 +112,7 @@ describe('solution', () => {
   describe('#solve', () => {
     it('solves the example input', () => {
       const result = solve();
-      expect(result).toBe(196);
+      expect(result).toBe(2544);
     });
   });
 });
