@@ -43,8 +43,47 @@ So, in this example, the total number of instructions required to produce every 
 
 Figure out the fewest number of instructions required to reprint each barcode in the list. *What is the total number of required instructions?*
 
-To begin, [get your puzzle input](4/input).
+Your puzzle answer was `8132`.
+
+The first half of this puzzle is complete! It provides one gold star: \*
+
+\--- Part Two ---
+----------
+
+You give the Elves the barcode printer instructions, but there seems to have been a miscommunication. That document they gave you wasn't a list of barcodes - it was *one barcode*. They aren't sure how all the random newlines got in there.
+
+Start by removing all of the newlines in your document; this will leave you with the actual, very long barcode that needs reprinting. For example, suppose you were originally given this document:
+
+```
+rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r
+
+```
+
+Removing the extra whitespace leaves you with this long barcode:
+
+```
+rro???g?g?????r???????g???yy?v?o???vb?g???y??v?or????r?o????????r??v?r
+```
+
+You still need to find the shortest sequence of instructions which causes the printer to eventually produce the barcode. In this example, this requires a minimum of `*16*` instructions, such as `rrovbrgogryybvro`.
+
+*What is the fewest number of instructions required to reprint the single giant barcode?*
 
 Answer:
 
-You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4) [Twitter](https://twitter.com/intent/tweet?text=%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
+Although it hasn't changed, you can still [get your puzzle input](4/input).
+
+You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=I%27ve+completed+Part+One+of+%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4) [Twitter](https://twitter.com/intent/tweet?text=I%27ve+completed+Part+One+of+%22Perilous+Pier%22+%2D+Day+4+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F4&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
