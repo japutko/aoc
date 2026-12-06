@@ -59,8 +59,25 @@ The sum of all of these numbers (counting each distinct number only once) is `*4
 
 Considering just the buttons on the Elves' fancy microwave, *what is the sum of every number reachable in at most three button presses?*
 
-To begin, [get your puzzle input](5/input).
+Your puzzle answer was `26341`.
+
+The first half of this puzzle is complete! It provides one gold star: \*
+
+\--- Part Two ---
+----------
+
+Sometimes, when their code is [compiling](https://xkcd.com/303/), the Elves have time for *more* than three button presses. They'd like to know *every* number they can make using the buttons on the fancy microwave.
+
+Of course, even fancy microwaves have limits, regardless of what the fancy salespeople want you to believe. In this case, the fancy microwave's screen can only display *at most four digits*. As a safety feature, if a button would cause the value displayed by the screen to exceed four digits, that button instead *does nothing*.
+
+So, if the displayed value were `4096`, pushing `[*2]` would change the value to `8192`. However, pushing `[*2]` while the screen shows `8192` would have no effect, leaving the displayed value as `8192`.
+
+Consider the above example again. Starting from `0`, you could obtain many different numbers with *any number of button presses*. The sum of every distinct number you could obtain is `*35332647*`.
+
+*What is the sum of every number reachable in any number of button presses?*
 
 Answer:
 
-You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=%22Rhythmic+Factory%22+%2D+Day+5+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F5) [Twitter](https://twitter.com/intent/tweet?text=%22Rhythmic+Factory%22+%2D+Day+5+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F5&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
+Although it hasn't changed, you can still [get your puzzle input](5/input).
+
+You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=I%27ve+completed+Part+One+of+%22Rhythmic+Factory%22+%2D+Day+5+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F5) [Twitter](https://twitter.com/intent/tweet?text=I%27ve+completed+Part+One+of+%22Rhythmic+Factory%22+%2D+Day+5+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F5&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
