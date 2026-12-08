@@ -1,8 +1,8 @@
 import { readInput } from '../../../utils/readInput';
 
-type Grid = Map<number, Set<number>>;
+export type Graph = Map<number, Set<number>>;
 
-export const instructionsToGrid = (instructions: string[]): Grid =>
+export const instructionsToGrid = (instructions: string[]): Graph =>
   instructions.reduce((prev, next) => {
     const [node, neighborNumbers] = next.split('-');
     const neighbors = neighborNumbers.split(',').map(Number);
@@ -25,8 +25,8 @@ export const instructionsToGrid = (instructions: string[]): Grid =>
     return prev;
   }, new Map<number, Set<number>>());
 
-export const findACorner = (grid: Grid): number => {
-  for (const [node, neighbors] of grid.entries()) {
+export const findACorner = (graph: Graph): number => {
+  for (const [node, neighbors] of graph.entries()) {
     if (neighbors.size === 2) {
       return node;
     }
@@ -34,14 +34,14 @@ export const findACorner = (grid: Grid): number => {
   throw new Error('No corner found');
 }
 
-export const bfs = (grid: Grid, start: number, depth: number): Set<number> => {
+export const bfs = (graph: Graph, start: number, depth: number): Set<number> => {
   let prev = new Set<number>();
   let level = new Set<number>([start]);
 
   for (let d = 0; d < depth; d++) {
     const next = new Set<number>();
     for (const node of level) {
-      for (const neighbor of grid.get(node) ?? []) {
+      for (const neighbor of graph.get(node) ?? []) {
         if (!prev.has(neighbor)) next.add(neighbor); // only the previous level can lead backwards
       }
     }

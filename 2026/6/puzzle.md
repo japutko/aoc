@@ -37,8 +37,29 @@ To begin, the Elves would like to know the ID of the light which is *exactly in 
 
 Analyze the wire connections described in the instruction manual. *What is the ID of the light which is exactly in the middle of the grid?*
 
-To begin, [get your puzzle input](6/input).
+Your puzzle answer was `1142`.
+
+The first half of this puzzle is complete! It provides one gold star: \*
+
+\--- Part Two ---
+----------
+
+Based on your analysis, the Elves start to untangle the giant grid of lights and wires. Directly connected lights are all the same distance apart, and the wires neatly form squares with lights at the corners. However, they quickly realize a new problem: they don't know the correct orientation for the grid!
+
+Fortunately, the lighting system also comes with a method that can be used to set up the grid in exactly the correct orientation by putting the lights with IDs `1`, `2`, and `3` at specific [coordinates](https://en.wikipedia.org/wiki/Cartesian_coordinate_system):
+
+* The light with ID `1` goes at coordinates `47,30`.
+* The light with ID `2` goes at coordinates `29,59`.
+* The light with ID `3` goes at coordinates `56,35`.
+
+After flipping and rotating the grid appropriately to line up those lights at the necessary positions, the lighting system is correctly oriented.
+
+In the above example, if you were to instead place the light with ID `1` at `11,20`, place the light with ID `2` at `10,22`, and place the light with ID `3` at `12,20`, then the light with ID `7` would end up at coordinates `*12,22*`. (This example uses much smaller coordinates for light IDs `1`, `2`, and `3` because it unfolds into a much smaller shape than your actual input. Your actual input should use the three coordinates in the list above.)
+
+Once the lighting system is correctly positioned, *what are the coordinates of the light with ID `2026`?*
 
 Answer:
 
-You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=%22Obscured+Airfield%22+%2D+Day+6+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F6) [Twitter](https://twitter.com/intent/tweet?text=%22Obscured+Airfield%22+%2D+Day+6+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F6&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
+Although it hasn't changed, you can still [get your puzzle input](6/input).
+
+You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=I%27ve+completed+Part+One+of+%22Obscured+Airfield%22+%2D+Day+6+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F6) [Twitter](https://twitter.com/intent/tweet?text=I%27ve+completed+Part+One+of+%22Obscured+Airfield%22+%2D+Day+6+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F6&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
