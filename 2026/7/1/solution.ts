@@ -1,16 +1,16 @@
 import { readInput } from '../../../utils/readInput';
 
-type AtRelation = {
+export type AtRelation = {
   type: 'AT';
   coordinates: { x: number, y: number };
 }
 
-type BetweenRelation = {
+export type BetweenRelation = {
   type: 'BETWEEN';
   referenceNodes: string[];
 }
 
-type FromRelation = {
+export type FromRelation = {
   type: 'FROM';
   referenceNode: string;
   coordinates: { x: number, y: number };

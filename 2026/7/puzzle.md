@@ -41,8 +41,23 @@ So, in this example, the `SHOVEL` is at `*10185,13797*`.
 
 As he hands you the document from the inside of his hat, the Elf warns you to be careful; there are a lot of extra unrelated instructions in there for non-shovel things. *What are the coordinates of the `SHOVEL`?*
 
-To begin, [get your puzzle input](7/input).
+Your puzzle answer was `14998,12951`.
+
+The first half of this puzzle is complete! It provides one gold star: \*
+
+\--- Part Two ---
+----------
+
+The Elves excitedly locate the shovel under a pile of excellent [metamorphic rocks](https://en.wikipedia.org/wiki/Metamorphic_rock)! Unfortunately, there's another problem.
+
+As an even further layer of security, the Elves *also* don't actually know where the barrel of quantum uncertainty was buried.
+
+Fortunately, the Elf who gave you the instructions remembers one important detail: they buried it under a giant `X`.
+
+Check your location instructions again. *What are the coordinates of the `X`?*
 
 Answer:
 
-You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=%22Lava+Flows%22+%2D+Day+7+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F7) [Twitter](https://twitter.com/intent/tweet?text=%22Lava+Flows%22+%2D+Day+7+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F7&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
+Although it hasn't changed, you can still [get your puzzle input](7/input).
+
+You can also [Shareon [Bluesky](https://bsky.app/intent/compose?text=I%27ve+completed+Part+One+of+%22Lava+Flows%22+%2D+Day+7+%2D+Advent+of+Code+2026+%23AdventOfCode+https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F7) [Twitter](https://twitter.com/intent/tweet?text=I%27ve+completed+Part+One+of+%22Lava+Flows%22+%2D+Day+7+%2D+Advent+of+Code+2026&url=https%3A%2F%2Fadventofcode%2Ecom%2F2026%2Fday%2F7&related=ericwastl&hashtags=AdventOfCode) [Mastodon](javascript:void(0);)] this puzzle.
