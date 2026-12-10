@@ -47,7 +47,7 @@ export const calculateReconstructionTime = (tile: Tile): number => {
   return TIME_MAP[tile.symbol] * positionFactor;
 }
 
-const CONNECTIONS_MAP: Record<TraceSymbol, Record<Directions, boolean>> = {
+export const CONNECTIONS_MAP: Record<TraceSymbol, Record<Directions, boolean>> = {
   '|': { top: true, bottom: true, left: false, right: false },
   '-': { top: false, bottom: false, left: true, right: true },
   'F': { top: false, bottom: true, left: false, right: true },
